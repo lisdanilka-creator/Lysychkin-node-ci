@@ -1,12 +1,16 @@
 {
   "name": "ci-node-demo",
-  "version": "1.0.0",
-  "description": "",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Практичне заняття 12: Terraform, EC2, Docker та GitHub Actions",
   "main": "index.js",
+  "engines": { "node": ">=24 <25" },
   "scripts": {
-    "build": "node build.js"
+    "start": "node index.js",
+    "build": "node build.js",
+    "check": "node --check index.js && node --check build.js && node --check tests/server.test.js",
+    "test": "node --test tests/server.test.js"
   },
-  "keywords": [],
   "author": "Daniil Lysychkin",
   "license": "ISC"
 }

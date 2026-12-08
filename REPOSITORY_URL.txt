@@ -1,0 +1,7 @@
+https://github.com/lisdanilka-creator/Lysychkin-node-ci
+
+Terraform:
+https://github.com/lisdanilka-creator/Lysychkin-node-ci/tree/main/terraform
+
+GitHub Actions:
+https://github.com/lisdanilka-creator/Lysychkin-node-ci/actions
