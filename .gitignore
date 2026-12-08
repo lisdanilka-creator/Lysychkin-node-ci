@@ -1,3 +1,22 @@
 node_modules/
 dist/
+.env
+.env.*
 *.log
+*.zip
+*.pem
+*.key
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.auto.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+__pycache__/
+ec2_known_hosts
+.DS_Store
+Thumbs.db
+# Commit the non-secret terraform.tfvars defaults and .terraform.lock.hcl.
+# Put account-specific local overrides in an ignored *.auto.tfvars file.
