@@ -81,7 +81,7 @@ jobs:
             --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
             --label "org.opencontainers.image.revision=$GITHUB_SHA" -t "$image" .
           docker run -d --name practice12-smoke -p 127.0.0.1:3000:3000 "$image"
-          curl --fail --silent --show-error --retry 15 --retry-connrefused --retry-delay 2 \
+          curl --fail --silent --show-error --retry 15 --retry-all-errors --retry-delay 2 --max-time 5 \
             http://127.0.0.1:3000/health -o health.json
           node -e "const h=require('./health.json');if(h.status!=='ok'||h.revision!==process.env.GITHUB_SHA)process.exit(1)"
           if [[ "$PUBLISH_IMAGE" != true ]]; then
